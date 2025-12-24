@@ -26,7 +26,7 @@ const Home = () => {
             <Button
               text={"Already Registered? Login"}
               bgcolor={"#cebafc"}
-              textcolor={"##1D2226"}
+              textcolor={"#1D2226"}
             />
           </Link>
         </div>
